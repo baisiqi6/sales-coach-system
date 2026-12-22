@@ -1,5 +1,7 @@
 # CoachStage 智能销售对练系统
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 基于钉钉生态的企业级 AI 对练系统，使用 Pipecat 实时语音框架实现 STT → LLM → TTS 全链路语音对话。
 
 ## 项目结构
@@ -144,3 +146,7 @@ Pipecat Pipeline:
 - [ ] 逐轮评分 + 评估报告生成
 - [ ] RAG 知识库集成
 - [ ] 主管后台功能
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
